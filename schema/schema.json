@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "files": {
+    "data/master_vocabulary.csv": {
+      "description": "Lexical items (words/phrases). Canonical source of truth.",
+      "primary_key": [
+        "French",
+        "English",
+        "POS"
+      ],
+      "columns": {
+        "French": {
+          "type": "string",
+          "required": true
+        },
+        "English": {
+          "type": "string",
+          "required": true
+        },
+        "POS": {
+          "type": "string",
+          "enum": [
+            "noun",
+            "verb",
+            "adj",
+            "adv",
+            "phrase",
+            "adj/adv",
+            ""
+          ],
+          "required": false
+        },
+        "Gender": {
+          "type": "string",
+          "enum": [
+            "m",
+            "f",
+            ""
+          ],
+          "required": false
+        },
+        "Category": {
+          "type": "string",
+          "required": false
+        },
+        "Difficulty": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "required": false
+        },
+        "Active": {
+          "type": "boolean",
+          "required": true
+        },
+        "Notes": {
+          "type": "string",
+          "required": false
+        },
+        "Source": {
+          "type": "string",
+          "required": false
+        }
+      }
+    },
+    "data/master_verbs.csv": {
+      "description": "Infinitive verb inventory (one row per verb).",
+      "primary_key": [
+        "Verb"
+      ],
+      "columns": {
+        "Verb": {
+          "type": "string",
+          "required": true
+        },
+        "English": {
+          "type": "string",
+          "required": false
+        },
+        "Group": {
+          "type": "string",
+          "enum": [
+            "-er",
+            "-ir",
+            "-re",
+            "x",
+            ""
+          ],
+          "required": false
+        },
+        "Irregular": {
+          "type": "boolean",
+          "required": true
+        },
+        "Difficulty": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "required": false
+        },
+        "Active": {
+          "type": "boolean",
+          "required": true
+        },
+        "Notes": {
+          "type": "string",
+          "required": false
+        },
+        "Source": {
+          "type": "string",
+          "required": false
+        }
+      }
+    },
+    "data/conjugation_drills.csv": {
+      "description": "Conjugation practice rows (separate training layer).",
+      "primary_key": [
+        "Verb",
+        "Tense",
+        "Person",
+        "French"
+      ],
+      "columns": {
+        "Verb": {
+          "type": "string",
+          "required": true
+        },
+        "Group": {
+          "type": "string",
+          "enum": [
+            "-er",
+            "-ir",
+            "-re",
+            "x",
+            ""
+          ],
+          "required": false
+        },
+        "Tense": {
+          "type": "string",
+          "required": true
+        },
+        "Person": {
+          "type": "string",
+          "required": false
+        },
+        "French": {
+          "type": "string",
+          "required": true
+        },
+        "English": {
+          "type": "string",
+          "required": false
+        },
+        "Source": {
+          "type": "string",
+          "required": false
+        }
+      }
+    }
+  },
+  "conventions": {
+    "encoding": "UTF-8",
+    "boolean_values": {
+      "true": [
+        "TRUE",
+        "True",
+        "true",
+        "1"
+      ],
+      "false": [
+        "FALSE",
+        "False",
+        "false",
+        "0"
+      ]
+    },
+    "pos_guidance": {
+      "noun": "Prefer including an article (le/la/un/une) when storing concrete nouns.",
+      "verb": "Store verbs as infinitives in master_verbs.csv; conjugated forms go only in conjugation_drills.csv.",
+      "phrase": "Multiword expressions, fixed phrases, or common sentence starters."
+    }
+  }
+}

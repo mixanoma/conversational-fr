@@ -1,0 +1,467 @@
+French,English,POS,Gender,Category,Difficulty,Active,Notes,Source
+absurde,absurd,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+bref,brief,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+complet,complete,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+confortable,comfortable,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+correct,correct,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+cruel,cruel,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+culturel,cultural,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+curieux,curious,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+dangereux,dangerous,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+délicieux,delicious,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+différent,different,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+élégant,elegant,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+exact,exact,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+excellent,excellent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+extraordinaire,extraordinary,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+important,important,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+impossible,impossible,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+intelligent,intelligent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+international,international,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+local,local,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+long,long,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+mobile,mobile,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+moderne,modern,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+normal,normal,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+original,original,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+permanent,permanent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+positif,positive,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+possible,possible,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+rare,rare,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+riche,rich,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+rond,round,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+secret,secret,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+sérieux,serious,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+simple,simple,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+social,social,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+spécial,special,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+super,super,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+temporaire,temporary,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+traditionnel,traditional,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+urgent,urgent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+compliqué,complicated,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+désespéré,desperate,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+difficile,difficult,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+expérimenté,experienced,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+généreux,generous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+imaginaire,imaginary,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+intéressant,interesting,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+magnifique,magnificent,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+merveilleux,marvellous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+montagneux,mountainous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+musclé,muscular,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+mystérieux,mysterious,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+nécessaire,necessary,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+négatif,negative,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+populaire,popular,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+pratique,practical,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+ridicule,ridiculous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+touristique,tourist,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+typique,typical,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+vivant,alive,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+beau,beautiful,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+joyeux,cheerful,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+obligatoire,compulsory,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+profond,deep,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+enchanté,delighted,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+facile,easy,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+amusant,entertaining,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+égal,equal,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+faux,false,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+célèbre,famous,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+rapide,fast,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+plat,flat,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+libre,free,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+bon,good,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+content,happy,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+haut,high,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+honnête,honest,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+immense,huge,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+gentil,kind,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+nouveau,new,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+ouvert,open,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+poli,polite,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+pauvre,poor,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+précédent,previous,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+grave,serious,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+timide,shy,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+petit,small,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+sûr,sure,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+fatigué,tired,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+désagréable,unpleasant,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+abordable,affordable,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+fâché,angry,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+embêtant,annoying,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+disponible,available,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+moyen,average,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+mauvais,bad,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+meilleur,better,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+ennuyeux,boring,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+génial,brilliant,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bon marché,cheap,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+fermé,closed,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+froid,cold,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+cuit,cooked,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+mort,dead,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+sale,dirty,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+rêveur,dreamy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+sec,dry,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+vide,empty,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+divertissant,entertaining,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+épuisé,exhausted,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+suivant,following,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+défendu,forbidden,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+gratuit,free,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+frais,fresh,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+drôle,funny,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+heureux,happy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+dur,hard,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+malade,ill,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+compris,included,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+léger,light,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bas,low,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+méchant,naughty,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+prochain,next,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bruyant,noisy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+vieux,old,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+autre,other,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+minable,pathetic,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+actuel,present,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+joli,pretty,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+interdit,prohibited,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+prêt,ready,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+triste,sad,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+plusieurs,several,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+court,short,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bête,silly,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+lent,slow,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+chic,stylish,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+souriant,smiling,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+désolé,sorry,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+carré,square,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+fort,strong,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+soudain,sudden,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+ensoleillé,sunny,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+surprenant,surprising,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+épouvantable,terrible,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+épais,thick,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+maigre,thin,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+moche,ugly,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+incroyable,unbelievable,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+malheureux,unhappy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+pressant,urgent,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+chaud,warm,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+faible,weak,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bienvenu,welcome,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+mouillé,wet,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+entier,whole,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+inquiet,worried,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+jeune,young,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+actif,active,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+annuel,annual,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+automatique,automatic,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+calme,calm,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+catholique,Catholic,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+classique,classical,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+découragé,discouraged,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+direct,direct,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+divin,divine,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+électrique,electric,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+fragile,fragile,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+furieux,furious,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+futur,future,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+général,general,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+indispensable,indispensable,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+industriel,industrial,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+médical,medical,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+musical,musical,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+national,national,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+officiel,official,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+pâle,pale,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+patient,patient,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+perpétuel,perpetual,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+personnel,personal,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+protestant,protestant,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+public,public,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+récent,recent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+rectangulaire,rectangular,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+religieux,religious,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+sévère,severe,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+sincère,sincere,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+solide,solid,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+technique,technical,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+terrible,terrible,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+violent,violent,adj/adv,,descriptive,0.0,True,,FR Adv:adj.xlsx / Sheet1
+affectueux,affectionate,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+anonyme,anonymous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+contemporain,contemporary,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+continuel,continuing,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+économique,economical,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+historique,historical,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+identique,identical,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+illustré,illustrated,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+militaire,military,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+multicolore,multicoloured,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+nerveux,nervous,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+passionné,passionate,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+pittoresque,picturesque,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+précieux,precious,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+précis,precise,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+privilégié,privileged,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+responsable de,responsible for,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+sanitaire,sanitary,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+satisfait,satisfied,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+secondaire,secondary,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+sensible,sensitive,adj/adv,,descriptive,1.0,True,,FR Adv:adj.xlsx / Sheet1
+climatisé,air-conditioned,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+bouillant,boiling,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+courageux,brave,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+prudent,cautious,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+interminable,endless,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+passionnant,exciting,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+détestable,ghastly,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+élevé,high,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+énorme,huge,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+impressionnant,impressive,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+amoureux,in love,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+isolé,isolated,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+jaloux,jealous,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+aimable,kind,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+neuf,new,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+parfait,perfect,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+agréable,pleasant,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+situé,situated,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+certain,sure,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+fatigant,tiring,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+insupportable,unbearable,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+compréhensif,understanding,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+habitué à,used to,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+utile,useful,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+habituel,usual,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+sauvage,wild,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+anxieux,worried,adj/adv,,descriptive,2.0,True,,FR Adv:adj.xlsx / Sheet1
+distrait,absent-minded,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+entendu,agreed,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+étonné,astonished,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+étonnant,astonishing,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+éveillé,awake,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+barbu,bearded,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+amer,bitter,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+né,born,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+ennuyé,bothered,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+apte,capable,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+gai,cheerful,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+chrétien,Christian,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+lâche,cowardly,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+créé,created,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+orné de,decorated with,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+détruit,destroyed,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+déçu,disappointed,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+décevant,disappointing,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+malhonnête,dishonest,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+affreux,dreadful,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+cher,expensive,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+supplémentaire,extra,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+inondé,flooded,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+étranger,foreign,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+fondé,founded,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+effrayant,frightened,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+avantageux,good value,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+reconnaissant,grateful,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+lourd,heavy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+blessé,injured,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+juif,Jewish,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+dernier,last,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+paresseux,lazy,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+tiède,lukewarm,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+fou,mad,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+aucun,not any,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+nombreux,numerous,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+aîné,oldest,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+essoufflé,out of breath,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+pénible,painful,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+paisible,peaceful,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+véritable,real,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+rafraîchissant,refreshing,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+agité,restless,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+mûr,ripe,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+assis,seated,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+choquant,shocking,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+abrégé,shortened,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+mince,slim,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+étendu,stretched out,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+convenable,suitable,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+gonflé,swollen,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+déchiré,torn,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+laid,ugly,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+inattendu,unexpected,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+imprévu,unforeseen,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+inconnu,unknown,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+bouleversé,upset,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+inutile,useless,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+valable,valid,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+accueillant,welcoming,adj/adv,,descriptive,3.0,True,,FR Adv:adj.xlsx / Sheet1
+un peu,a little,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+cash,cash,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+bon marché,cheap,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+fermé,closed,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+bon appétit,enjoy your meal,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+assez,enough,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+cher,expensive,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+gratuit,free,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+frais,fresh,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+à l'intérieur,inside,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+beaucoup,much,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+bon,nice,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+ouvert,open,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+à l'extérieur,outside,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+eau pétillante,sparkling water,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+eau plate,still water,phrase,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'alcool,the alcohol,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'apéritif,the aperitif,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la carte de banque,the bank card,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la bière,the beer,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'addition,the bill,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le pain,the bread,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le petit-déjeuner,the breakfast,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la chaise,the chair,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le fromage,the cheese,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'enfant,the child,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le café,the coffee,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le cuisinier,the cook,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la carte de crédit,the credit card,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le dessert,the dessert,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la boisson,the drink,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'entrée,the first course,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le poisson,the fish,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la fourchette,the fork,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+les frites,the French fries,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le jus de fruits,the fruit juice,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le jardin,the garden,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le verre,the glass,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la glace,the ice cream,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le couteau,the knife,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le lunch,the lunch,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le plat principal,the main dish,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la mayonnaise,the mayonnaise,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la viande,the meat,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le menu,the menu,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le plat du jour,the menu of the day,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+les moules,the mussels,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la commande,the order,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+les pâtes,the pasta,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le paiement,the payment,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le poivre,the pepper,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la place,the place,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'assiette,the plate,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la volaille,the poultry,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le produit,the product,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la qualité,the quality,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le vin rouge,the red wine,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le riz,the rice,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la salade,the salad,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le sel,the salt,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la sauce,the sauce,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la boisson fraîche,the soft drink,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la soupe,the soup,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la cuillère,the spoon,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'étoile,the star,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la suggestion,the suggestion,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la table,the table,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le thé,the tea,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la terrasse,the terrace,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+la tomate,the tomato,noun,f,restaurant,,True,,FR vocabulary.xlsx / restaurant
+les légumes,the vegetables,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le garçon,the waiter,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+l'eau,the water,noun,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le vin blanc,the white wine,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+le vin,the wine,noun,m,restaurant,,True,,FR vocabulary.xlsx / restaurant
+boire,to drink,verb,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+manger,to eat,verb,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+commander,to order,verb,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+tva,vat,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+végétarien,vegetarian,,,restaurant,,True,,FR vocabulary.xlsx / restaurant
+vraiment,actually,adv,,everyday,,True,,FR vocabulary.xlsx / everyday
+après,after,,,everyday,,True,,FR vocabulary.xlsx / everyday
+déjà,already,,,everyday,,True,,FR vocabulary.xlsx / everyday
+aussi,also,,,everyday,,True,,FR vocabulary.xlsx / everyday
+toujours,always,,,everyday,,True,,FR vocabulary.xlsx / everyday
+et,and,,,everyday,,True,,FR vocabulary.xlsx / everyday
+encore un,another,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+mauvais,bad,,,everyday,,True,,FR vocabulary.xlsx / everyday
+parce que,because,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+grand,big,,,everyday,,True,,FR vocabulary.xlsx / everyday
+difficile,difficult,,,everyday,,True,,FR vocabulary.xlsx / everyday
+pendant,during,,,everyday,,True,,FR vocabulary.xlsx / everyday
+tôt,early,,,everyday,,True,,FR vocabulary.xlsx / everyday
+facile,easy,,,everyday,,True,,FR vocabulary.xlsx / everyday
+partout,everywhere,,,everyday,,True,,FR vocabulary.xlsx / everyday
+loin,far,,,everyday,,True,,FR vocabulary.xlsx / everyday
+rapide,fast,,,everyday,,True,,FR vocabulary.xlsx / everyday
+peu,few,,,everyday,,True,,FR vocabulary.xlsx / everyday
+par exemple,for example,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+bien,good,,,everyday,,True,,FR vocabulary.xlsx / everyday
+bonsoir,good evening,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+bonne chance,good luck,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+bonjour,good morning,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+au revoir,goodbye,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+lourd,heavy,,,everyday,,True,,FR vocabulary.xlsx / everyday
+bonjour,hello,,,everyday,,True,,FR vocabulary.xlsx / everyday
+ici,here,,,everyday,,True,,FR vocabulary.xlsx / everyday
+coucou,hi,,,everyday,,True,,FR vocabulary.xlsx / everyday
+salut,hi/bye,,,everyday,,True,,FR vocabulary.xlsx / everyday
+comment,how,adv,,everyday,,True,,FR vocabulary.xlsx / everyday
+combien,how many,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+immédiatement,immediately,adv,,everyday,,True,,FR vocabulary.xlsx / everyday
+important,important,,,everyday,,True,,FR vocabulary.xlsx / everyday
+à tout de suite,in a bit,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+alors,"in that case, so",phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+c'est,it's,,,everyday,,True,,FR vocabulary.xlsx / everyday
+tard,late,,,everyday,,True,,FR vocabulary.xlsx / everyday
+léger,light,,,everyday,,True,,FR vocabulary.xlsx / everyday
+comme,like,,,everyday,,True,,FR vocabulary.xlsx / everyday
+jamais,never,,,everyday,,True,,FR vocabulary.xlsx / everyday
+nouveau,new,,,everyday,,True,,FR vocabulary.xlsx / everyday
+prochain,next,,,everyday,,True,,FR vocabulary.xlsx / everyday
+gentil,nice,,,everyday,,True,,FR vocabulary.xlsx / everyday
+pas de problème,no problem,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+pas du tout,not at all,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+pas assez,not enough,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+maintenant,now,,,everyday,,True,,FR vocabulary.xlsx / everyday
+naturellement,of course,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+bien sûr,of course,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+d'accord,okay,,,everyday,,True,,FR vocabulary.xlsx / everyday
+sur,on,,,everyday,,True,,FR vocabulary.xlsx / everyday
+seulement,only,adv,,everyday,,True,,FR vocabulary.xlsx / everyday
+ou,or,,,everyday,,True,,FR vocabulary.xlsx / everyday
+peut-être,perhaps,,,everyday,,True,,FR vocabulary.xlsx / everyday
+s'il vous plaît,please,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+à la semaine prochaine,see you next week,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+à bientôt,see you soon,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+à demain,see you tomorrow,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+depuis,since,,,everyday,,True,,FR vocabulary.xlsx / everyday
+petit,small,,,everyday,,True,,FR vocabulary.xlsx / everyday
+parfois,sometimes,,,everyday,,True,,FR vocabulary.xlsx / everyday
+désolé,sorry,,,everyday,,True,,FR vocabulary.xlsx / everyday
+c'est une bonne idée,that's a good idea,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+c'est possible,that's possible,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+c'est exact,that's right,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+c'est vrai,that's true,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+puis,then,,,everyday,,True,,FR vocabulary.xlsx / everyday
+là-bas,there,,,everyday,,True,,FR vocabulary.xlsx / everyday
+il y a,there is,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+il n'y a pas de,there is no,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+donc,"therefore, so",phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+ce/cette [nom],this [noun],phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+sous,under,,,everyday,,True,,FR vocabulary.xlsx / everyday
+urgent,urgent,,,everyday,,True,,FR vocabulary.xlsx / everyday
+bienvenue,welcome,,,everyday,,True,,FR vocabulary.xlsx / everyday
+quoi,what,,,everyday,,True,,FR vocabulary.xlsx / everyday
+quand,when,,,everyday,,True,,FR vocabulary.xlsx / everyday
+où ?,where?,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday
+qui,who,,,everyday,,True,,FR vocabulary.xlsx / everyday
+pourquoi,why,,,everyday,,True,,FR vocabulary.xlsx / everyday
+avec,with,,,everyday,,True,,FR vocabulary.xlsx / everyday
+sans,without,,,everyday,,True,,FR vocabulary.xlsx / everyday
+oui,yes,,,everyday,,True,,FR vocabulary.xlsx / everyday
+de rien,you're welcome,phrase,,everyday,,True,,FR vocabulary.xlsx / everyday

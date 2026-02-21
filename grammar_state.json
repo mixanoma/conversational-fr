@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "level_self_assessed": "A1",
+  "tenses_unlocked": [
+    "present"
+  ],
+  "structures_unlocked": {
+    "negation_ne_pas": false,
+    "questions_est_ce_que": false,
+    "questions_inversion": false,
+    "object_pronouns_basic": false,
+    "passé_composé": false,
+    "futur_proche": false,
+    "imparfait": false,
+    "conditionnel": false,
+    "subjonctif": false
+  },
+  "core_verbs_target": [
+    "être",
+    "avoir",
+    "aller",
+    "faire",
+    "vouloir",
+    "pouvoir"
+  ],
+  "connectors_target": [
+    "et",
+    "mais",
+    "parce que",
+    "donc",
+    "alors",
+    "quand",
+    "si"
+  ],
+  "notes": "Update this file as new grammar is introduced. Agents should constrain generation to unlocked items unless explicitly doing a 'new material' drill."
+}
