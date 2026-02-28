@@ -1,33 +1,21 @@
-current_level: A1/A2 (early conversational)
+schema_version: 1
+
+current_level: "A1/A2 (early conversational)"
 
 fluency_phase:
-  current_focus: output fluency
-  constraint: short conversational responses
+  current_focus: "output fluency"
+  constraint: "short conversational responses"
 
 active_grammar_focus:
-  - present tense (-er verbs)
-  - basic negation (ne ... pas)
-  - question formation (est-ce que vs inversion)
-  - sentence word order stability
+  - "present tense (-er verbs)"
+  - "basic negation (ne ... pas)"
+  - "question formation (est-ce que vs inversion)"
+  - "sentence word order stability"
 
 recurring_error_patterns:
-  - translating phrases literally from English
-  - confusion with time expressions (e.g., "chaque jour")
-  - hesitation due to missing vocabulary
-  - dropping articles in simple sentences
+  - "translating phrases literally from English"
+  - "confusion with time expressions (e.g., chaque jour)"
+  - "hesitation due to missing vocabulary"
+  - "dropping articles in simple sentences"
 
-correction_style:
-  verbosity: minimal
-  move_on_when_correct: true
-  short_example_when_incorrect: true
-  encouragement_limit_minutes: 5
-
-session_behavior:
-  french_speed: slow
-  english_speed: normal
-  avoid_contractions_in_tutor_french: true
-  allow_student_contractions: true
-  male_speaker_register: true
-  stylized_accent_mode_enabled: true
-
-last_updated: 2026-02-28
+last_updated: "2026-02-28"
