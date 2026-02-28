@@ -1,196 +1,175 @@
+# Conversational-FR  
+### Building French Fluency with AI + Structured Memory
 
-# French Language Engine
+This repository documents a public experiment:
 
-This repository is not a flashcard deck.
+> Can conversational fluency be accelerated by combining AI voice sessions with version-controlled learning state?
 
-It is a **stateful conversational fluency engine** designed to move from A1 → conversational fluency in structured phases.
-
-The goal is production fluency — not passive recognition.
-
----
-
-# Philosophy
-
-Fluency is not knowing many words.
-Fluency is being able to produce sentences automatically under constraint.
-
-This engine builds:
-
-• Core verb automaticity  
-• Connector-driven flow  
-• Gradual tense expansion  
-• Controlled vocabulary activation  
-• Structured grammar unlocking  
-
-The system separates lexical knowledge from grammar state so an agent can generate conversations that are:
-
-- Constrained to known structures
-- Gradually progressive
-- Adaptive over time
+Instead of treating language practice as disposable chat history, this project treats it as a **stateful system**.
 
 ---
 
-# Architecture Overview
+## 🎯 Goal
 
-## 1️⃣ Lexical Layer (data/)
+Reach confident conversational French (A1 → B2) using:
 
-### master_vocabulary.csv
-All lexical items (words + phrases).
+- Short focused voice sessions  
+- Structured correction loops  
+- Persistent grammar state  
+- Immutable session logs  
+- Git as long-term memory  
 
-Used for:
-- Controlled dialogue generation
-- Vocabulary activation
-- Difficulty filtering
+This is not just language learning.
 
-### master_verbs.csv
-Infinitive verbs only.
-This prevents conjugated forms from polluting the core lexicon.
-
-### conjugation_drills.csv
-Practice layer only.
-Used when drilling tense control.
+It is an experiment in **human-AI co-learning architecture**.
 
 ---
 
-## 2️⃣ Grammar State (grammar_state.json)
+## 🧠 Core Idea
 
-This file controls what the engine is allowed to use.
+ChatGPT provides short-term conversational memory.  
+GitHub provides long-term structured memory.
 
-Example fields:
+Each session works like this:
 
-- tenses_unlocked
-- structures_unlocked
-- core_verbs_target
-- connectors_target
+1. Start with a small “bootstrap” summary of current level and focus.
+2. Practice conversational French (10–20 minutes).
+3. End the session with structured YAML output:
+   - New vocabulary
+   - Error patterns
+   - Corrections
+   - Next session focus
+   - Level estimate
+   - Confidence level
+4. Commit the log.
+5. Update `grammar_state.yaml` if needed.
 
-The agent must constrain generation to unlocked grammar unless explicitly introducing new material.
-
-This prevents overwhelming the learner.
-
----
-
-## 3️⃣ Session Memory (logs/)
-
-conversation_log.jsonl
-
-Append-only log of sessions containing:
-- Topic
-- Vocabulary used
-- Errors observed
-- Grammar introduced
-- Suggested state updates
-
-This creates longitudinal progression.
+**Short-term memory → Voice session**  
+**Long-term memory → Repo**  
+**Progress dashboard → grammar_state.yaml**  
+**History → logs/**  
 
 ---
 
-# Learning Phases
+## 📂 Repository Architecture
+```
+/state/
+grammar_state.yaml
+session_bootstrap.md
 
-## Phase 1 – Present Tense Stabilization
+/logs/
+YYYY-MM-DD.yaml
+```
+---
 
-Goal:
-Automatic control of:
+### `/state/grammar_state.yaml`
 
-être, avoir, aller, faire, vouloir, pouvoir
+A living summary of:
 
-Focus:
-- Full sentences
-- Negation
-- Basic questions
-- 30–50 high-frequency words
+- Current level
+- Active grammar focus
+- Recurring error patterns
+- Correction style
+- Session behavior rules
+- Fluency phase
 
-No tense expansion yet.
+This file stays small and intentional.
 
 ---
 
-## Phase 2 – Connector Layer
+### `/logs/YYYY-MM-DD.yaml`
 
-Add:
-- mais
-- parce que
-- donc
-- alors
-- quand
-- si
+Immutable per-session records containing:
 
-This turns short answers into flowing speech.
+- New vocabulary
+- Grammar mistake patterns
+- Corrections applied
+- Focus for next session
+- Difficulty estimate
+- Confidence level
+- Progress notes
 
----
-
-## Phase 3 – Narrative Control
-
-Unlock:
-- passé composé
-- time markers (hier, aujourd’hui, demain)
-
-Now conversation becomes story-capable.
+Each session becomes a structured data point.
 
 ---
 
-## Phase 4 – Opinion & Hypothesis
+## 🔁 Why Not Just Use Chat History?
 
-Add:
-- futur proche
-- conditional structures
-- soft subjunctive exposure
+Long chat threads:
 
-This builds conversational depth.
+- Drift in tone and pace
+- Lose correction consistency
+- Hit context limits
+- Mix learning state with noise
 
----
+This project avoids that by:
 
-# Agent Usage Model
+- Using one focused session per block
+- Rehydrating deliberately
+- Logging consistently
+- Restarting when drift occurs
 
-Each session should:
-
-1. Generate a short controlled dialogue (topic-based)
-2. Prompt production (no recognition-only drills)
-3. Introduce minimal new material
-4. Log observed weaknesses
-5. Suggest updates to grammar_state.json
-
-Production > Recognition
+Structure beats accumulation.
 
 ---
 
-# Design Principles
+## 🤖 Why No VPS / Autonomous Agents?
 
-• No vocabulary dumping  
-• No premature advanced grammar  
-• No random drill generation  
-• Gradual lexical density increase  
-• Controlled complexity growth  
+Because simplicity scales better at this stage.
 
-This repository is designed to scale over years if needed.
+This system runs on:
 
----
+- A ChatGPT subscription
+- Manual Git commits
+- Small YAML files
 
-# Your Current Level
+No background servers.  
+No 24/7 automation.  
+No infrastructure complexity.
 
-Self-assessed: A1
-
-Initial objective:
-Re-activate core verbs in present tense and build automatic sentence production.
+If automation becomes necessary later, it can be layered on top.
 
 ---
 
-# Long-Term Goal
+## 📈 What This Repository Explores
 
-Conversational fluency.
+- AI as a conversational tutor
+- State persistence across sessions
+- Structured feedback loops
+- Language learning as version control
+- Error pattern tracking over time
+- Confidence measurement
 
-Meaning:
-- Ability to sustain spontaneous dialogue
-- Ability to narrate past events
-- Ability to express opinions
-- Ability to paraphrase when missing vocabulary
-- Reduced internal translation
+It is both a fluency project and a systems design experiment.
 
 ---
 
-# Next Step
+## 🚀 Who This Is For
 
-Commit this repository to GitHub.
+- Language learners curious about AI
+- Engineers who think in systems
+- Builders experimenting with AI companions
+- Anyone interested in persistent memory architectures
 
-Begin Phase 1 sessions.
+---
 
-We build automaticity first.
-Fluency follows structure.
+## 🛠 Current Status
+
+- Level: Early A1/A2  
+- Session format: 10–20 minute voice blocks  
+- Logging format: YAML  
+- State model: Manual rehydration  
+
+---
+
+## 📌 Philosophy
+
+Language learning improves when:
+
+- Feedback is immediate
+- Errors are tracked structurally
+- Progress is versioned
+- Sessions are intentional
+- State is persistent
+
+This repository is a working example of that principle.
