@@ -1,0 +1,57 @@
+session_date: 2026-02-28
+session_type: voice
+level_estimate: A1/A2 (early conversational)
+
+focus_area:
+  primary: output fluency
+  secondary:
+    - sentence structure transfer (French → English word order)
+    - daily routine vocabulary
+    - reflexive verbs (se réveiller, s’asseoir)
+    - verb conjugation (-er verbs, prendre)
+
+topics_discussed:
+  - morning routine
+  - coffee (flat white)
+  - tea (thé blanc)
+  - dog walking habits
+  - spouse routine
+  - idiom: "boucler la boucle"
+
+grammar_observed:
+  strengths:
+    - good control of basic present tense structure
+    - successful reflexive construction modeling
+    - correct use of "je promène"
+    - improved article usage (un café, du thé)
+  recurring_errors:
+    - missing articles (prendre café)
+    - verb conjugation (je prend → je prends)
+    - literal English transfer
+    - gender agreement hesitation (mon chien, elle…)
+
+fluency_notes:
+  - increased comfort producing longer sentences
+  - good engagement in stylized French word-order drills
+  - strong structural awareness during grammar-transfer exercises
+
+accent_mode_work:
+  - practiced English with French word order
+  - practiced structural mirroring
+  - responded well to minimal correction format
+
+correction_style_used:
+  minimal: true
+  moved_on_when_correct: true
+  short_examples_when_incorrect: true
+
+next_session_focus:
+  - stabilize article usage (du / un / le)
+  - reinforce verb endings (-s in je prends)
+  - question formation practice
+  - expand descriptive vocabulary about people/animals
+
+overall_assessment:
+  progress: steady
+  output_confidence: improving
+  structural_awareness: strong for level
